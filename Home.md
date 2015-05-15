@@ -7,3 +7,7 @@ SeteTellerAutomat (STA) er et utviklingsprosjekt med formål å automatisere kar
 Dette skjer hovedsakelig ved å tolke datafilene som BillettService bruker i sin webapplikasjon for salg.
 
 Dette prosjektet er open source, men er et samarbeidsprosjekt mellom Rosenborg-supportere. Du må elske RBK for å bidra.
+
+## De viktigste sidene på denne wikien
+
+[ETT-koder](https://github.com/RosenborgSupporterSoftware/staut/wiki/ETT-koder) - Oversikt over ETT-kodene som angir setestatus.
