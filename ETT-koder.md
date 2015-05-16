@@ -125,6 +125,9 @@ Vemundo på RBKweb:
 vegardj på RBKweb:
 > "Sesongkort hvit" (på NB) ser ut til å være 4C9 for voksne, og 4CC for barn/honnør/student.
 
+Teori:
+> Kan det være så enkelt at koder som starter på (når man tar bort paddede nuller) 4C rett og slett er sesongkort? Holder vann med det vi vet så langt?
+
 ## Eksempel-XML fra en tribunerad som viser ETT-koder i farta
 
 Dette er en XML-fil som viser ett element bare kalt E, som representerer setedata for én rad med seter.
