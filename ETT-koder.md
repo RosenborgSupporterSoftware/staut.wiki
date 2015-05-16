@@ -4,6 +4,50 @@
 
 Dette er koder som angir status på seter inne på stadion. Seter kan være solgt/sesongkort, til salgs, foreløpig ikke lagt ut til salg. Vi jobber med å tolke betydningen av de ulike kodene gjennom observasjon og fantastiske logiske resonnementer. I tillegg hjelper det veldig å få vite om forskjellige typer billetter som folk kjøper, hvordan de har kjøpt dem osv. Desto mer info vi har om disse kodene, desto mer presist vil vi være i stand til å anslå tilskuertall i kommende kamper.
 
+## ETT-kodenes anatomi
+
+Videre titting i koden viser at de først 8 tegnene i koden er "qualifier_bits", de neste 2 er "seat flags" og de siste 2 er "base type": 
+
+Code:
+
+            _local2.qualifier_bits = int(("0X" + _arg1.substr(0, 8))); 
+            _local2.seat_flags = int(("0X" + _arg1.substr(8, 2))); 
+            _local2.base_type = int(("0X" + _arg1.substr(10, 2))); 
+
+
+Koden ser bare på de siste to tegnene for å avgjøre om det er en tilgjengelig plass eller en "solgt eller holdt" plass: 
+
+Code:
+
+     _local6 = int(("0X" + _local4.substr(10, 2))); 
+                    if ((((((Context.svlDataStore.named_integer_hash.available_seat_base_type_high >= _local6)) && ((Context.svlDataStore.named_integer_hash.\ 
+    available_seat_base_type_low <= _local6)))) && (!((_local6 == 31))))){ 
+                        this.opens = (this.opens + _local5); 
+                    } else { 
+                        if (_local6 != 31){ 
+                            this.solds_and_holds = (this.solds_and_holds + _local5); 
+                        }; 
+                    }; 
+
+
+Altså, så lenge de to siste tegnene (som i hex blir et tall mellom 0 og 31) er lavere enn available_seat_base_type_high og høyere enn available_seat_base_type_low så er plassen tilgjengelig, hvis ikke er den utilgjengelig. Tallet 31 er tydeligvis spesielt, da er plassen hverken tilgjengelig eller utilgjengelig. Denne koden er brukt 14 ganger i lista over: 
+
+14 <Ett>00000000001E</Ett> 
+
+1E i hex = 31 
+
+Disse plassene kan vi da sannsynligvis fjerne helt fra totalen. 
+
+En kjapp sjekk viser at iallefall noen av disse plassene svarer til der OrionPax så ? istedet for O eller A i plasslistene: 
+
+                <Ett>00000000001E</Ett> 
+                <C>2</C> 
+                <Dc>?</Dc> 
+
+Disse to plassene her er felt SA, rad 29, plass 1 og 2. Vi kan kanskje finne ut om det er noe spesielt med disse. 
+
+Ellers har alle kodene 01 som de to siste symbolene, som nok betyr "base type" utilgjengelig.
+
 ## Kjente ETT-koder
 
 **000000080001** - Hele felt SB har hatt denne koden. Betyr antageligvis "Reservert bortesupporter".
