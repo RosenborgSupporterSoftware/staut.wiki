@@ -6,9 +6,124 @@ Dette er koder som angir status på seter inne på stadion. Seter kan være solg
 
 ## Kjente ETT-koder
 
+**000000080001** - Hele felt SB har hatt denne koden. Betyr antageligvis "Reservert bortesupporter".
+
+**000000170001** - 100 plasser på ØØ, ~530 på RB. Reserverte "vennebilletter"?
+
+**000004C70001** - Sesongkort gull
+
+**000004C90001** - Sesongkort hvit voksne, basert på vegardj sin info
+
+**000004CC0001** - Sesongkort hvit barn/honnør/student, basert på vegardj sin info
+
 ## Foreløpig ukjente ETT-koder
 
-## Forskningsnotater som vi foreløpig ikke har fått noe ut av.
+000000000000
+000004020001 
+000004010001 
+000004CE0001 
+000004CD0001 
+000004CB0001 
+000004C80001 
+000004130001 
+000005960001 
+000004030001 
+0000040D0001 
+000004040001 
+000000050001 
+000000040001 
+000004CF0001 
+000005C20001 
+000004CA0001 
+000004720001 
+000005900001 
+0000040B0001 
+000005010001 
+000004140001 
+000005910001 
+000004FB0001 
+000004FA0001 
+000004640001 
+000004050001 
+000005C80001 
+000004730001 
+000000230001 
+0000046E0001 
+000005000001 
+000004FF0001 
+000004690001 
+000004D00001 
+000004FD0001 
+000005920001 
+0000046F0001 
+000004150001 
+000004650001 
+000000120001 
+000004FC0001 
+000008100001 
+000005C30001 
+000005020001 
+000004FE0001 
+00000000001E 
+000008750001 
+000005950001 
+000004100001 
+000004090001 
+000004060001 
+0000052C0001 
+000009960001 
+000008090001 
+000008C70001 
+000008CF0001 
+000008C90001 
+000005CC0001 
+000005930001 
+000000030001 
+000008CB0001 
+000008650001 
+000004710001 
+0000046A0001 
+000004080001 
+000009C80001 
+000008C80001 
+000008020001 
+000004F90001 
+000004160001 
+000000140001 
+000000010001 
+000009010001 
+000008CC0001 
+000008640001 
+000008080001 
+000008040001 
+000008030001 
+000008010001 
+000005C40001 
+0000046B0001 
+000004670001 
+
+## Forskningsnotater som vi foreløpig ikke har fått tolket ferdig.
+
+Vemundo på RBKweb:
+> Det er minst 86 ulike koder for utilgjengelige billetter, disse (tatt fra salget mot Start) er listet litt tidligere i tråden. Kodene kalles "Extended Ticket Type" i koden, det er 12 hexadesimale siffer. Det er hovedsaklig de 8 første sifferne som er interessante. Disse kalles "qualifier_bits" i koden. De neste 2 sifferne kalles "seat_flag" i koden, såvidt jeg har sett er de alltid 00 for våre data, så dermed ikke interessante. De siste 2 sifferne kalles "base type" i koden, og har noe betydning. 
+
+> Betydning av "base_type": 
+
+> I våre data er base type 00 for "åpne" billetter, 01 for alle andre billetter som er solgt eller reservert, og 31 (1E i hex) for billetter som er hverken tilgjengelig, solgt eller reservert (de såkalte ? billettene). Så, vi trenger base_type for å identifisere disse ? billettene, de har ingen qualifier_bits satt.
+
+> For alle plasser med base_type 01, må vi se på qualifier_bits for å finne ut om det er en reservert eller solgt plass. De kodene jeg tror noe om så langt er: 
+> (skrevet i hex og dropper nuller til venstre) 
+
+> 8: Før LSK kampen nå har omtrent hele SB denne koden. Tenker det betyr "reservert for bortesupporter". 
+
+> 17: Før Start kampen har hele RB denne koden når det er en stund til kamp, også ca 100 plasser på ØØ. Før LSK kampen nå har i tillegg omtrent hele UB på Rema tribunene denne koden. Jeg tror dette betyr plasser som er "holdt igjen" intill videre av ulike årsaker, bl.a. potensielt behov for bortesupportere. 
+
+> 4C7: Mine egne "sesongkort gull" på QA har denne koden. Antar det betyr "sesongkort gull".
+
+> Det er nærliggende å tro at det er et system i qualifier_bits, og at vi bør tolke de i hex format og ikke 10er desimal. Det er bare de tre siste av 8 siffer som er brukt i de 86 kodene. En gjetning er at alle qualifier_bits på formatet 4XX er ulike kategorier av sesongkort, det ser ut til å stemme omtrentlig med antallet, men tenkte regne ut mer nøyaktig og se.
+
+vegardj på RBKweb:
+> "Sesongkort hvit" (på NB) ser ut til å være 4C9 for voksne, og 4CC for barn/honnør/student.
 
 ## Eksempel-XML fra en tribunerad som viser ETT-koder i farta
 
