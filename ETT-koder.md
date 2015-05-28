@@ -60,6 +60,8 @@ Ellers har alle kodene 01 som de to siste symbolene, som nok betyr "base type" u
 
 **000004CC0001** - Sesongkort hvit barn/honnør/student, basert på vegardj sin info
 
+**0000040D0001** - Vennebillett bestilt av sesongkortinnehaver. Basert på billettinfo fra Makkverk.
+
 ## Foreløpig ukjente ETT-koder
 
 000000000000
@@ -72,7 +74,6 @@ Ellers har alle kodene 01 som de to siste symbolene, som nok betyr "base type" u
 000004130001 
 000005960001 
 000004030001 
-0000040D0001 
 000004040001 
 000000050001 
 000000040001 
