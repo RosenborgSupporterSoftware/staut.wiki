@@ -81,7 +81,6 @@ Ellers har alle kodene 01 som de to siste symbolene, som nok betyr "base type" u
 000000040001 
 000004CF0001 
 000005C20001 
-000004CA0001 
 000004720001 
 000005900001 
 0000040B0001 
