@@ -54,7 +54,9 @@ Ellers har alle kodene 01 som de to siste symbolene, som nok betyr "base type" u
 
 **000000170001** - 100 plasser på ØØ, ~530 på RB. Reserverte "vennebilletter"?
 
-**000004C70001** - Sesongkort gull
+**000004C70001** - Sesongkort gull voksne
+
+**000004CA0001** - Sesongkort gull honnør (basert på info fra zender)
 
 **000004C90001** - Sesongkort hvit voksne, basert på vegardj sin info
 
