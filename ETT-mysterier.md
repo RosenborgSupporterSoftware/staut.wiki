@@ -10,3 +10,4 @@ http://www.rbkweb.no/forum/viewtopic.php?p=763568#763568
 
 Tolket jeg den feil - det ser ut som dette nok ikke var sesongkort allikevel? Den dukket ikke opp i lista jeg fikk når jeg hentet ut fra kamper som ikke er lagt ut for salg enda.
 
+[Vemundo] Nå i etterpåklokskap tolker jeg det som at det er tre "vanlige" plasser med familierabatt, og ikke sesongkort.
