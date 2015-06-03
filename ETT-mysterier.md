@@ -1,0 +1,12 @@
+# ETT-mysterier
+
+På denne siden tenkte jeg vi kan samle ting vi foreløpig ikke forstår 100% rundt ETT-kodene brukt av RBK / BS.
+
+## 413 - Sesongkort som ikke er sesongkort?
+
+Meldingen fra hoboj0e: 
+
+http://www.rbkweb.no/forum/viewtopic.php?p=763568#763568
+
+Tolket jeg den feil - det ser ut som dette nok ikke var sesongkort allikevel? Den dukket ikke opp i lista jeg fikk når jeg hentet ut fra kamper som ikke er lagt ut for salg enda.
+
