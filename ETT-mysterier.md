@@ -15,3 +15,5 @@ Tolket jeg den feil - det ser ut som dette nok ikke var sesongkort allikevel? De
 [larsarus] Jeg kjenner hoboj0e, og de har definitivt sesongkort (han, hans bror og hans nevø). VA er vel "familietribunen".
 
 [OrionPax/Havremunken/Rune] Humm, da må denne kanskje forbli et mysterie litt til. For hvis vi henter ned dataene for hjemmekampen mot Haugesund nå (som vel er årets siste), burde ikke alle som da har sesongkort dukke opp der? Disse plassene så jeg ikke når jeg forsøkte fila fra den kampen.
+
+[Vemundo] Mulig at sesongkortene hans kommer i tillegg til disse plassene han nevnte? At de kjøpte noen flere billetter til en kamp? Enig i at alle sesongkort burde dukke opp i resten av kampene, vil anta at alle de filene til enhvert tid holdes oppdatert med reelt salg.
