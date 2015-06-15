@@ -13,3 +13,5 @@ Tolket jeg den feil - det ser ut som dette nok ikke var sesongkort allikevel? De
 [Vemundo] Nå i etterpåklokskap tolker jeg det som at det er tre "vanlige" plasser med familierabatt, og ikke sesongkort.
 
 [larsarus] Jeg kjenner hoboj0e, og de har definitivt sesongkort (han, hans bror og hans nevø). VA er vel "familietribunen".
+
+[OrionPax/Havremunken/Rune] Humm, da må denne kanskje forbli et mysterie litt til. For hvis vi henter ned dataene for hjemmekampen mot Haugesund nå (som vel er årets siste), burde ikke alle som da har sesongkort dukke opp der? Disse plassene så jeg ikke når jeg forsøkte fila fra den kampen.
