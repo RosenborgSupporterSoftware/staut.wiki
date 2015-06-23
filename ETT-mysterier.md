@@ -17,3 +17,5 @@ Tolket jeg den feil - det ser ut som dette nok ikke var sesongkort allikevel? De
 [OrionPax/Havremunken/Rune] Humm, da må denne kanskje forbli et mysterie litt til. For hvis vi henter ned dataene for hjemmekampen mot Haugesund nå (som vel er årets siste), burde ikke alle som da har sesongkort dukke opp der? Disse plassene så jeg ikke når jeg forsøkte fila fra den kampen.
 
 [Vemundo] Mulig at sesongkortene hans kommer i tillegg til disse plassene han nevnte? At de kjøpte noen flere billetter til en kamp? Enig i at alle sesongkort burde dukke opp i resten av kampene, vil anta at alle de filene til enhvert tid holdes oppdatert med reelt salg.
+
+[larsarus] Ok, jeg får høre med dem en gang til. I og med at det ble Oslo-flytting på meg og derfor ikke ble med på å fornye/flytte sesongkort fra Adidas så har jeg egentlig bare info om hva de sa de skulle gjøre. Kanskje de har gjort det annerledes pga andre forhold.
