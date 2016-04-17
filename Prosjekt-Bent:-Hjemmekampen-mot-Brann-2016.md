@@ -4,7 +4,7 @@ STAut kl. 19:00: 19294
 RBKs annonserte fasit: 19399
 Avvik: 105
 
-Koder i bruk kl. 19:00 kampdag:
+Koder i bruk kl. 19:00 kampdag, antall, og hvordan STAut oppfatter dem p.t.:
 
 * 000004020001: 1959stk. - Sold
 * 000004010001: 1706stk. - Sold
