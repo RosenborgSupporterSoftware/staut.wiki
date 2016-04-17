@@ -1,7 +1,9 @@
 Tippeligaen, 16/4-16 kl. 18, mot Brann.
 
 STAut kl. 19:00: 19294
+
 RBKs annonserte fasit: 19399
+
 Avvik: 105
 
 Koder i bruk kl. 19:00 kampdag, antall, og hvordan STAut oppfatter dem p.t.:
