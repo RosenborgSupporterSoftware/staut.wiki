@@ -10,4 +10,6 @@ Tanken er at vi publiserer så mye data som folk trenger for å se på og tenke 
 
 Alle steiner skal snus i jakten på en presis Setetellerautomat!
 
+[10/4 18:00 vs. Aalesund](https://github.com/RosenborgSupporterSoftware/staut/wiki/Prosjekt-Bent:-Hjemmekampen-mot-Aalesund-2016)
+
 [16/4 18:00 vs. Brann](https://github.com/RosenborgSupporterSoftware/staut/wiki/Prosjekt-Bent:-Hjemmekampen-mot-Brann-2016)
